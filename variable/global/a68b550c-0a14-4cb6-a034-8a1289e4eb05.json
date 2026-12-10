@@ -2,7 +2,7 @@
  "entityType": "variable",
  "data": {
   "createdAt": "2026-12-02T11:00:52.817Z",
-  "updatedAt": "2026-12-10T11:12:23.456385Z",
+  "updatedAt": "2026-12-10T11:14:04.365911Z",
   "isDeleted": false,
   "entityId": "a68b550c-0a14-4cb6-a034-8a1289e4eb05",
   "name": "address",
@@ -10,7 +10,7 @@
   "scope": "workspace",
   "dataType": "string",
   "value": {
-   "data": "kishanganjj",
+   "data": "kishanganj",
    "isSecret": false,
    "canReset": true
   },
