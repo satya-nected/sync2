@@ -1,0 +1,20 @@
+{
+ "entityType": "variable",
+ "data": {
+  "createdAt": "2026-12-02T11:00:52.817Z",
+  "updatedAt": "2026-12-02T11:00:52.817Z",
+  "isDeleted": false,
+  "entityId": "a68b550c-0a14-4cb6-a034-8a1289e4eb05",
+  "name": "address",
+  "category": "globalVar",
+  "scope": "workspace",
+  "dataType": "string",
+  "value": {
+   "data": "kishanganjjj",
+   "isSecret": false,
+   "canReset": true
+  },
+  "isFunction": false,
+  "functionName": ""
+ }
+}
