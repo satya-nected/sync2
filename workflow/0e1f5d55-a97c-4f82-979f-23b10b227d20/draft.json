@@ -2,21 +2,21 @@
  "entityType": "workflow",
  "data": {
   "createdAt": "2026-11-19T08:29:27.094Z",
-  "updatedAt": "2026-12-22T06:29:10.817067Z",
+  "updatedAt": "2026-12-22T06:31:30.563842Z",
   "isDeleted": false,
-  "testedAt": "2026-12-22T06:29:05.946Z",
-  "publishedAt": "2026-12-22T06:29:10.799Z",
+  "testedAt": "2026-12-22T06:31:25.105Z",
+  "publishedAt": "2026-12-22T06:31:30.54Z",
   "entityId": "0e1f5d55-a97c-4f82-979f-23b10b227d20",
-  "version": "9.40",
+  "version": "9.50",
   "name": "wf2",
-  "commitId": "commit-f32dbd87-913a-461e-b8b2-9b3405702a50",
+  "commitId": "commit-47e0428b-5e8f-4755-9e63-2d27bf690874",
   "status": "published",
   "lastVersion": "draft",
   "isLive": true,
   "commitInfo": {
-   "title": "Forked from 1.30",
-   "description": "v1",
-   "timeStamp": "2026-12-22T06:29:10.796Z"
+   "title": "Forked from 9.40",
+   "description": "v4",
+   "timeStamp": "2026-12-22T06:31:30.535Z"
   },
   "startNode": "n_EOTxjt",
   "description": "",
@@ -27,7 +27,7 @@
   "nodes": [
    {
     "position": {
-     "x": 431.25,
+     "x": 541.5,
      "y": 0
     },
     "style": null,
@@ -94,7 +94,7 @@
    },
    {
     "position": {
-     "x": 431.25,
+     "x": 541.5,
      "y": 130
     },
     "style": null,
@@ -133,7 +133,7 @@
    },
    {
     "position": {
-     "x": 431.25,
+     "x": 541.5,
      "y": 205
     },
     "style": null,
@@ -194,13 +194,13 @@
      "blockName": "response",
      "mcpServers": null,
      "branches": null,
-     "testedAt": "2026-12-22T06:29:05.946Z"
+     "testedAt": "2026-12-22T06:31:25.105Z"
     },
     "draggable": false
    },
    {
     "position": {
-     "x": 431.25,
+     "x": 541.5,
      "y": 335
     },
     "style": null,
