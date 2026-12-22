@@ -2,21 +2,21 @@
  "entityType": "workflow",
  "data": {
   "createdAt": "2026-11-19T08:29:27.094Z",
-  "updatedAt": "2026-12-22T06:31:30.563842Z",
+  "updatedAt": "2026-12-22T06:35:33.19236Z",
   "isDeleted": false,
-  "testedAt": "2026-12-22T06:31:25.105Z",
-  "publishedAt": "2026-12-22T06:31:30.54Z",
+  "testedAt": "2026-12-22T06:35:26.726Z",
+  "publishedAt": "2026-12-22T06:35:33.169Z",
   "entityId": "0e1f5d55-a97c-4f82-979f-23b10b227d20",
-  "version": "9.50",
+  "version": "10.00",
   "name": "wf2",
-  "commitId": "commit-47e0428b-5e8f-4755-9e63-2d27bf690874",
+  "commitId": "commit-c13b2116-8d3b-49f2-a707-60bc09038c8a",
   "status": "published",
   "lastVersion": "draft",
   "isLive": true,
   "commitInfo": {
-   "title": "Forked from 9.40",
-   "description": "v4",
-   "timeStamp": "2026-12-22T06:31:30.535Z"
+   "title": "Forked from 9.50",
+   "description": "vrfe",
+   "timeStamp": "2026-12-22T06:35:33.156Z"
   },
   "startNode": "n_EOTxjt",
   "description": "",
@@ -194,7 +194,7 @@
      "blockName": "response",
      "mcpServers": null,
      "branches": null,
-     "testedAt": "2026-12-22T06:31:25.105Z"
+     "testedAt": "2026-12-22T06:35:26.726Z"
     },
     "draggable": false
    },
