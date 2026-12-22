@@ -1,0 +1,49 @@
+{
+ "entityType": "testcase",
+ "category": "workflow",
+ "isList": true,
+ "dataList": [
+  {
+   "createdAt": "2026-12-03T08:04:53.747Z",
+   "updatedAt": "2026-12-03T08:06:19.296799Z",
+   "isDeleted": false,
+   "entityId": "16b0b90a-64ff-46ba-bd00-98a173cbbc0b",
+   "name": "Test 2",
+   "source": "import",
+   "group": [
+    ""
+   ],
+   "input": {
+    
+   },
+   "output": {
+    "output": {
+ 
+}
+   }
+  },
+  {
+   "createdAt": "2026-12-03T08:04:53.736Z",
+   "updatedAt": "2026-12-03T08:06:19.290992Z",
+   "isDeleted": false,
+   "entityId": "adac11c5-d300-4c6f-8c18-879ac8c8bc59",
+   "name": "Test 1",
+   "source": "import",
+   "group": [
+    ""
+   ],
+   "input": {
+    "ci": {
+     "name": {
+ "value": "null"
+}
+    }
+   },
+   "output": {
+    "output": {
+ "key_0": "null"
+}
+   }
+  }
+ ]
+}
