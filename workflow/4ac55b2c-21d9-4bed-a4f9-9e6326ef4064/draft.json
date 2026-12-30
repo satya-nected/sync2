@@ -2,21 +2,21 @@
  "entityType": "workflow",
  "data": {
   "createdAt": "2026-12-30T09:46:16.637Z",
-  "updatedAt": "2026-12-30T10:59:39.929638Z",
+  "updatedAt": "2026-12-30T11:04:34.23964Z",
   "isDeleted": false,
-  "testedAt": "2026-12-30T10:59:34.811Z",
-  "publishedAt": "2026-12-30T10:59:39.903Z",
+  "testedAt": "2026-12-30T11:04:30.021Z",
+  "publishedAt": "2026-12-30T11:04:34.23Z",
   "entityId": "4ac55b2c-21d9-4bed-a4f9-9e6326ef4064",
-  "version": "0.40",
+  "version": "0.50",
   "name": "qaqadbn",
-  "commitId": "commit-4ef310ba-b95b-4c05-9596-a95979c8bcf4",
+  "commitId": "commit-dffcb5a3-88d2-4ec1-a64a-98607e9881ae",
   "status": "published",
   "lastVersion": "draft",
   "isLive": true,
   "commitInfo": {
-   "title": "Forked from 0.30",
-   "description": "v1",
-   "timeStamp": "2026-12-30T10:59:39.9Z"
+   "title": "Forked from 0.40",
+   "description": "v",
+   "timeStamp": "2026-12-30T11:04:34.227Z"
   },
   "startNode": "3",
   "description": "",
@@ -135,32 +135,13 @@
  "notSend": false,
  "order": 0,
  "schemaId": ""
-},
-      "key_1": {
- "value": 10,
- "executedValue": "10",
- "name": "key_1",
- "dataType": "numeric",
- "source": "",
- "attribute": "",
- "keySource": "",
- "keyAttribute": "",
- "mapping": false,
- "isOptional": false,
- "isNullable": false,
- "isCaseSensitive": false,
- "sendNull": false,
- "notSend": false,
- "order": 1,
- "schemaId": ""
 }
      },
      "output": null,
      "executedValue": {
       "error": "",
       "output": {
- "key_0": "kishanganjm",
- "key_1": 10
+ "key_0": "kishanganjm"
 }
      },
      "settings": {
@@ -186,7 +167,7 @@
      "blockName": "response",
      "mcpServers": null,
      "branches": null,
-     "testedAt": "2026-12-30T10:59:34.811Z"
+     "testedAt": "2026-12-30T11:04:30.021Z"
     },
     "draggable": false
    },
