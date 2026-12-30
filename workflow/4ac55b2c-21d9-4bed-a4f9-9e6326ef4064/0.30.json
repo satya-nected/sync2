@@ -1,0 +1,292 @@
+{
+ "entityType": "workflow",
+ "live": true,
+ "data": {
+  "createdAt": "2026-12-30T09:46:16.637Z",
+  "updatedAt": "2026-12-30T10:56:32.703Z",
+  "isDeleted": false,
+  "testedAt": "2026-12-30T10:56:27.782Z",
+  "publishedAt": "2026-12-30T10:56:32.698Z",
+  "entityId": "4ac55b2c-21d9-4bed-a4f9-9e6326ef4064",
+  "version": "0.30",
+  "name": "qaqadbn",
+  "commitId": "commit-e6e475e5-ca78-4c15-bc34-268f18a4120e",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Forked from 0.20",
+   "description": "bv",
+   "timeStamp": "2026-12-30T10:56:32.697Z"
+  },
+  "startNode": "3",
+  "description": "",
+  "trigger": {
+   "apiNode": "1",
+   "cronNode": ""
+  },
+  "nodes": [
+   {
+    "position": {
+     
+    },
+    "style": null,
+    "sourcePosition": "",
+    "targetPosition": "",
+    "id": "1",
+    "type": "trigger",
+    "data": {
+     "input": {
+      
+     },
+     "output": null,
+     "executedValue": {
+      
+     },
+     "settings": {
+      "authType": "private",
+      "isEnabled": true
+     },
+     "nodeType": "apiTrigger",
+     "entity": "",
+     "entityId": "",
+     "pluginName": "",
+     "status": "",
+     "name": "Trigger",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "trigger",
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     
+    },
+    "style": null,
+    "sourcePosition": "",
+    "targetPosition": "",
+    "id": "2",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "pluginName": "",
+     "status": "",
+     "name": "",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     
+    },
+    "style": null,
+    "sourcePosition": "",
+    "targetPosition": "",
+    "id": "3",
+    "type": "responseNode",
+    "data": {
+     "input": {
+      "key_0": {
+ "value": null,
+ "executedValue": null,
+ "name": "key_0",
+ "dataType": "string",
+ "source": "globalVar",
+ "attribute": "address",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+}
+     },
+     "output": null,
+     "executedValue": {
+      "error": "",
+      "output": {
+ "key_0": "kishanganjm"
+}
+     },
+     "settings": {
+      
+     },
+     "nodeType": "responseNode",
+     "entity": "responseNode",
+     "entityId": "",
+     "pluginName": "",
+     "status": "success",
+     "name": "Response",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "response",
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "2026-12-30T10:56:27.782Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     
+    },
+    "style": null,
+    "sourcePosition": "",
+    "targetPosition": "",
+    "id": "4",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "pluginName": "",
+     "status": "",
+     "name": "",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "mcpServers": null,
+     "branches": null,
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   }
+  ],
+  "edges": [
+   {
+    "style": null,
+    "id": "1",
+    "markerEnd": "",
+    "label": "",
+    "source": "1",
+    "target": "2",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": null,
+    "id": "2",
+    "markerEnd": "",
+    "label": "",
+    "source": "2",
+    "target": "3",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": null,
+    "id": "3",
+    "markerEnd": "",
+    "label": "",
+    "source": "3",
+    "target": "4",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   }
+  ],
+  "isEnabled": true,
+  "settings": {
+   "auditIO": false,
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "datamask": {
+    "enableInTest": false,
+    "keys": null
+   }
+  },
+  "comment": "",
+  "isDemo": false
+ },
+ "dependencies": [
+  {
+   "isDeleted": false,
+   "createdAt": "2026-12-30T09:58:47.387973Z",
+   "updatedAt": "2026-12-30T10:56:32.700851Z",
+   "entityCommitId": "commit-e6e475e5-ca78-4c15-bc34-268f18a4120e",
+   "entityType": "workflow",
+   "entityId": "4ac55b2c-21d9-4bed-a4f9-9e6326ef4064",
+   "entityVersion": "0.30",
+   "entityNodeId": "address",
+   "dependencyType": "variable",
+   "dependencyId": "a68b550c-0a14-4cb6-a034-8a1289e4eb05",
+   "dependencyVersion": "live"
+  }
+ ]
+}
